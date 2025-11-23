@@ -1,0 +1,20 @@
+[toolchain]
+package_manager = "yarn"
+anchor_version = "0.32.1"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+origin_protocol = "5K48SvpPmUMikA8n2cNkr7CKK8NVVh4uCyrzSp1UAHmd"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
